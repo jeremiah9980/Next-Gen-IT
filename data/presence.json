@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T18:07:56Z",
+  "generated_at": "2026-12-05T00:16:48Z",
   "pipeline": {
     "status": "ok",
-    "last_run_id": "47394404888",
+    "last_run_id": "47453179585",
     "duration_sec": 0.1,
     "scanned": 1,
     "errors": 0
@@ -11,7 +11,7 @@
     {
       "domain": "example.com",
       "company": "Example Inc",
-      "last_scanned": "2026-12-04T18:07:55Z",
+      "last_scanned": "2026-12-05T00:16:48Z",
       "error": null,
       "score": 100,
       "prev_score": 100,
@@ -55,7 +55,7 @@
         "up": true,
         "https": true,
         "status_code": 200,
-        "response_ms": 86,
+        "response_ms": 65,
         "final_url": "https://example.com/"
       },
       "flags": [],
