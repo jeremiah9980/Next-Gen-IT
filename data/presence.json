@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T12:07:24Z",
+  "generated_at": "2026-12-20T18:06:58Z",
   "pipeline": {
     "status": "ok",
-    "last_run_id": "50622975811",
+    "last_run_id": "50660905383",
     "duration_sec": 0.1,
     "scanned": 1,
     "errors": 0
@@ -11,10 +11,10 @@
     {
       "domain": "example.com",
       "company": "Example Inc",
-      "last_scanned": "2026-12-20T12:07:24Z",
+      "last_scanned": "2026-12-20T18:06:58Z",
       "error": null,
       "score": 100,
-      "prev_score": null,
+      "prev_score": 100,
       "email": {
         "spf": {
           "status": "pass",
@@ -55,7 +55,7 @@
         "up": true,
         "https": true,
         "status_code": 200,
-        "response_ms": 80,
+        "response_ms": 63,
         "final_url": "https://example.com/"
       },
       "flags": [],
