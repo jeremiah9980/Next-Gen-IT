@@ -1,65 +1,19 @@
 {
-  "generated_at": "2026-12-20T00:15:55Z",
+  "generated_at": "2026-12-20T06:09:26Z",
   "pipeline": {
-    "status": "ok",
-    "last_run_id": "50558283869",
-    "duration_sec": 0.2,
+    "status": "degraded",
+    "last_run_id": "50589530346",
+    "duration_sec": 5.1,
     "scanned": 1,
-    "errors": 0
+    "errors": 1
   },
   "domains": [
     {
       "domain": "example.com",
       "company": "Example Inc",
-      "last_scanned": "2026-12-20T00:15:55Z",
-      "error": null,
-      "score": 100,
-      "prev_score": 100,
-      "email": {
-        "spf": {
-          "status": "pass",
-          "record": "v=spf1 -all"
-        },
-        "dkim": {
-          "status": "found",
-          "selectors": [
-            "default",
-            "selector1",
-            "selector2",
-            "google",
-            "k1",
-            "s1",
-            "s2",
-            "mail",
-            "smtp",
-            "dkim",
-            "mandrill",
-            "everlytickey1",
-            "zmail"
-          ]
-        },
-        "dmarc": {
-          "status": "enforcing",
-          "policy": "reject",
-          "record": "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s"
-        },
-        "mx": {
-          "status": "present",
-          "hosts": [
-            ""
-          ],
-          "provider": null
-        }
-      },
-      "website": {
-        "up": true,
-        "https": true,
-        "status_code": 200,
-        "response_ms": 134,
-        "final_url": "https://example.com/"
-      },
-      "flags": [],
-      "report_url": null
+      "last_scanned": "2026-12-20T06:09:21Z",
+      "error": "LifetimeTimeout: The resolution lifetime expired after 5.006 seconds: Server Do53:1.1.1.1@53 answered The DNS operation timed out after 4.979 seconds",
+      "prev_score": 100
     }
   ]
 }
